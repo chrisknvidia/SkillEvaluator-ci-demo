@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Skill checks
+on:
+  pull_request:
+    paths:
+      - stable-smoke-skills/**
+permissions: {}
+jobs:
+  skills:
+    permissions:
+      contents: read
+      id-token: write
+    uses: NVIDIA/SkillEvaluator/.github/workflows/skill-checks-stable.yml@stable
+    with:
+      paths: stable-smoke-skills
