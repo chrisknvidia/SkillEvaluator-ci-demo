@@ -53,3 +53,5 @@ It does not introduce external definitions or resolve domain disagreements by gu
 ## Troubleshooting
 If the source contains conflicting definitions, include each meaning with its own wording.
 If text is empty or invalid, identify the input problem and request a readable excerpt.
+
+<!-- Stable comments smoke test. -->
